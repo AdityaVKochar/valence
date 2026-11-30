@@ -1,0 +1,22 @@
+[
+  {
+    "name": "ui",
+    "color": "5319E7",
+    "description": "Web app and user interface"
+  },
+  {
+    "name": "backend",
+    "color": "1D76DB",
+    "description": "Go API and application data"
+  },
+  {
+    "name": "judge",
+    "color": "0E8A16",
+    "description": "Judge worker and problem evaluation"
+  },
+  {
+    "name": "infra",
+    "color": "FBCA04",
+    "description": "Development, CI, deployment, and operations"
+  }
+]
